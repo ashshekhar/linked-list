@@ -1,26 +1,28 @@
-# Data Structures
+# Linked list
 
-## Linked List Program
+A singly linked list in Python, written as a lab for CMPSC 132 at Penn State.
 
-1. Create a node class and linked list class. 
+## Methods
 
-2. Add the following function from lecture to your linked list class
+| Method | What it does |
+|---|---|
+| `addFirst(e)` | Adds to the front |
+| `addLast(e)` | Adds to the end |
+| `add(index, e)` | Inserts at an index |
+| `removeFirst()` | Removes the first element |
+| `removeLast()` | Removes the last element |
+| `remove(index)` | Removes the element at an index |
+| `get(index)` | Returns the element at an index |
+| `getSize()` | Returns the number of elements |
+| `clear()` | Empties the list |
 
-    addFirst(e)
+## Use it
 
-    addLast (e)
+```python
+from CMPSC132_Lab6_Shekhar import LinkedList
 
-    add(index, e)
-
-    removeFirst 
-
-    removeLastremove(index)
-
-3. Add the following methods to the linked list class.
-
-    a.Return the size of the listdef : getSize(self)
-
-    b.Clear the list : def clear(self)
-
-    c.Return the element from this list at the specified index : def get(self, index):
-
+numbers = LinkedList()
+numbers.addFirst(1)
+numbers.addLast(2)
+print(numbers.getSize())  # 2
+```
